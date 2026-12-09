@@ -13,14 +13,16 @@
             <th>ADDED</th>
             <th>ACTION</th>
         </tr>
+        {% for t in tasks %}
         <tr>
-            <td></td>
-            <td></td>
+            <td>{{t.content}}</td>
+            <td>{{t.date_created.date()}}</td>
             <td>
                 <a href="">DELETE</a><br>
                 <a href="">UPDATE</a>
             </td>
         </tr>
+        {% endfor %}
     </table>
 
     <form action="/" method="POST">
